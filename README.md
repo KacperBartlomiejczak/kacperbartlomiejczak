@@ -1,5 +1,5 @@
 Hey there 💪  
-I’m [Kacper](https://www.kacperbartlomiejczak.pl), a frontend developer from Poland.
+I’m [Kacper](https://www.kacperbartlomiejczak.pl), a fullstack developer from Poland.
 
 I focus on building clean, fast and practical web apps that solve problems I run into as a student – task managers, study dashboards and small productivity tools.
 
