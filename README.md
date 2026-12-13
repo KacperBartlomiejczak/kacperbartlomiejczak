@@ -14,8 +14,7 @@ I'd rather ship something imperfect and iterate than overthink and build nothing
     accounts.                                                                                    
 - **[Mac-pulse](https://github.com/KacperBartlomiejczak/Mac-pulse)** — Native macOS app built
     in Swift & SwiftUI for real-time system monitoring and disk cleanup.                         
-- **[AI Anomaly Detector                                                                     
-    (HackNation)](https://github.com/KacperBartlomiejczak/AI-Anomaly-Detector-HackNation)** — Full-stack AI app (Next.js, FastAPI, PyTorch, Docker) detecting anomalies in vehicle X-ray   
+- **[AI Anomaly Detector(HackNation)](https://github.com/KacperBartlomiejczak/AI-Anomaly-Detector-HackNation)** — Full-stack AI app (Next.js, FastAPI, PyTorch, Docker) detecting anomalies in vehicle X-ray   
     scans.                                                                                       
                                                                                                  
 🌐 **Portfolio:** [kacperbartlomiejczak.pl](https://www.kacperbartlomiejczak.pl/)            
